@@ -85,3 +85,19 @@ function updateScore() {
 slider.addEventListener('input', updateScore);
 updateText();
 updateScore();
+
+const timestamp = document.querySelector('#timestamp');
+let clockTimer;
+function updateClock() {
+  clearTimeout(clockTimer);
+  const now = new Date();
+  const date = now.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  const time = now.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
+  timestamp.dateTime = now.toISOString();
+  timestamp.textContent = date + ' ' + time;
+  clockTimer = setTimeout(updateClock, 60000 - now.getTime() % 60000);
+}
+
+document.addEventListener('visibilitychange', updateClock);
+window.addEventListener('pageshow', updateClock);
+updateClock();

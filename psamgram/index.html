@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Psamgram · AI Written Parody Generator</title>
+  <link rel="icon" href="./icon.svg">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<aside>
+  <img class="logo" src="./icon.svg" alt="">
+  <div class="collapse">‹</div>
+  <div class="nav active"><svg class="type" aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="currentColor" opacity=".32"/><path d="M7 9V6h10v3m-5-3v12m-3 0h6" stroke-width="2"/></svg> Text Detection</div>
+  <div class="nav"><svg class="pic" aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="currentColor" opacity=".32"/><path d="M4 14q3-4 6 0t5 2 5 3M17 7h.1" stroke-width="2"/></svg> Image Detection</div>
+  <div class="nav"><svg class="video" aria-hidden="true" viewBox="0 0 24 24"><rect y="2" width="18" height="20" rx="5" fill="currentColor" opacity=".5"/><path d="M18 9q6-5 6 0v6q0 5-6 0" fill="currentColor"/></svg> Video Detection <b>NEW</b></div>
+  <h3>History</h3>
+  <div class="nav"><svg class="file" aria-hidden="true" viewBox="0 0 24 24"><rect width="24" height="24" rx="6" fill="currentColor" opacity=".32"/><path d="M7 12h5m-5 5h10M15 1v6h6z" stroke-width="2"/></svg> All Checks</div>
+  <h3>More features</h3>
+  <div class="nav"><svg class="mail" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" width="20" height="18" rx="4" fill="currentColor" opacity=".4"/><path fill="currentColor" d="M2 6Q0 6 0 10v11q0 3 12 3t12-3V10q0-4-2-4v5l-10 6-10-6z"/><path d="M7 5h5M7 9h9"/></svg> Gmail Integration</div>
+  <div class="nav"><svg class="flag" aria-hidden="true" viewBox="0 0 24 24"><ellipse cx="12" cy="20" rx="12" ry="4" fill="currentColor" opacity=".4"/><path d="M12 20V1l10 6-10 5" fill="currentColor"/></svg> API / MCP</div>
+  <div class="spacer"></div>
+  <div class="news">
+    <svg viewBox="0 0 80 50" aria-hidden="true" class="fox">
+      <path fill="#f08413" d="M11 35Q16 29 22 21Q18 8 21 2Q26 1 35 12H45Q54 1 59 2Q62 8 58 21Q64 30 69 35Q40 64 11 35"/>
+      <path fill="#fff3cd" d="M24 6L31 15L25 20ZM56 6L49 15L55 20ZM13 35Q32 31 40 35Q48 31 67 35L53 50H27Z"/>
+      <path fill="#ffe479" d="M30 22l2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1zM50 22l2 4 5 1-4 3 1 5-4-3-4 3 1-5-4-3 5-1zM68 1l2 4 4 1-4 1-2 4-1-4-4-1 4-1zM6 23l2 3 3 1-3 1-2 3-1-3-3-1 3-1z"/>
+      <path fill="#472312" d="M37 34q3-2 6 0l-3 3z"/>
+      <path fill="#8e3c09" d="M21 43Q6 38 12 32T26 39ZM59 43Q74 38 68 32T54 39Z"/>
+    </svg>
+    <span><svg class="star" aria-hidden="true" viewBox="0 0 24 24"><path d="M10 4l3 7 7 3-7 2-3 7-2-7-7-2 7-3zM18 1v5m-2.5-2.5h5M21 7v3m-1.5-1.5h3"/></svg></span> See what’s new <i><svg class="close" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></i>
+  </div>
+  <div class="nav"><svg class="more" aria-hidden="true" viewBox="0 0 24 24"><path stroke-width="3" d="M3 5h13" opacity=".4"/><path stroke-width="3" d="M8 12h13M3 19h13"/></svg> More</div>
+  <div class="org"><span><svg class="bag" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="16" rx="4" fill="currentColor" opacity=".45"/><path d="M8 6V3h8v3"/><path fill="currentColor" d="M1 6h22v7L12 16 1 13z"/></svg></span><div>Psamgram for Organizations<small>LMS, API &amp; custom solutions</small></div></div>
+  <div class="plans"><svg class="bag" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="16" rx="4" fill="currentColor" opacity=".45"/><path d="M8 6V3h8v3"/><path fill="currentColor" d="M1 6h22v7L12 16 1 13z"/></svg> <div>View Plans<br><span>Currently on Free</span></div> <svg class="back" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></div>
+</aside>
+<main>
+  <header>
+    <svg class="back" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg> <svg class="expand" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 10V5h5M5 5l5 5m4 4 5 5m0-5v5h-5"/></svg>
+    <span class="wordmark"><img class="logo" src="./icon.svg" alt="">Psamgram.</span>
+    <svg class="plus" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg>
+    <div class="compact"><img class="logo" src="./icon.svg" alt=""> <div><strong>Iran’s military has seized</strong><small>AI Written</small></div></div>
+    <div class="credits">Credits <span></span> <strong>18 left</strong></div>
+    <div class="outline"><span>Share</span><svg class="network" aria-hidden="true" viewBox="0 0 24 24"><circle cx="5" cy="12" r="3"/><circle cx="17" cy="4" r="3"/><circle cx="17" cy="20" r="3"/><path d="M8 10l6-4M8 14l6 4"/></svg></div> <svg class="down" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 14v6h16v-6M12 3v11m-4-4 4 4 4-4"/></svg> <svg class="dots" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="4" r="2.2" fill="currentColor"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><circle cx="12" cy="20" r="2.2" fill="currentColor"/></svg>
+  </header>
+  <article>
+    <div class="heading"><h1>Iran’s military has seized</h1><strong><svg class="robot" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="16" rx="3"/><path d="M12 6V2M2 15h20M8 10v1m8-1v1M8 18.5h.2m3.8 0h.2m3.8 0h.2"/></svg> AI Written</strong></div>
+    <div class="meta"><svg class="clock" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Dec 21, 2026 10:24 AM <svg class="doc" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 2h9l6 6v14H5zM14 2v6h6m-11 1h2m-2 4h7m-7 4h7"/></svg> <span class="count">154 words</span></div>
+    <div class="tools"><svg class="copy" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h13v13H3zM8 8V3h13v13h-5"/></svg> <div><b>a</b>AI Highlight <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9l8 8 8-8"/></svg></div></div>
+    <div class="editor">
+      <p aria-hidden="true"></p>
+      <textarea aria-label="Text to highlight" placeholder="Type or paste text here…" spellcheck="false" autocomplete="off">Iran’s military has seized control of the country’s finances over the past decade, amassing billions of dollars each year in a gradual but stark shift in the balance of power. It did so, in large part, by capturing Iran’s most valuable resource: oil.
+An analysis of Iran’s finances reveals how the government handed over a vast portion of the country’s oil to the military, giving it authority over sales of crude.
+The military now functions as a parallel oil ministry, running an elaborate smuggling network to fund itself. Crude is funneled covertly between tankers, fortunes are wired via cryptocurrency and shadowy military-linked middlemen market the oil.
+The analysis shows how the armed services, particularly the most powerful group, the Islamic Revolutionary Guards Corps, now dominate Iran by combining their newfound authority over oil sales with their long-entrenched business interests. Although this shift began years ago, the U.S.-Israeli war has only reinforced the military’s importance.</textarea>
+    </div>
+  </article>
+  <section aria-label="Detection result">
+    <div class="tabs"><span><svg class="meter" aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" opacity=".3" d="M2 19a12 12 0 1 1 20 0z"/><path fill="currentColor" d="M9 7l6 10a3.5 3.5 0 1 1-6 1z"/></svg> Overview</span><span><svg class="details" aria-hidden="true" viewBox="0 0 24 24"><rect y="2" width="10" height="10" rx="3" fill="currentColor"/><path opacity=".45" stroke-width="2.4" d="M14 5h9m-9 5h9M1 15h22M1 20h13"/></svg> Details</span><span><svg class="notes" aria-hidden="true" viewBox="0 0 24 24"><rect x="1" y="6" width="15" height="17" rx="4" fill="currentColor" opacity=".4" transform="rotate(-15 8 14)"/><g transform="rotate(15 15 10)"><rect x="7" width="15" height="18" rx="4" fill="currentColor"/><path stroke="white" d="M11 8h7m-7 4h4"/></g></svg> Notes</span></div>
+    <div class="result">
+      <div class="dismiss"><svg class="close" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></div>
+      <div class="summary">
+        <svg class="robot" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="16" rx="3"/><path d="M12 6V2M2 15h20M8 10v1m8-1v1M8 18.5h.2m3.8 0h.2m3.8 0h.2"/></svg>
+        <div><h2>AI Written <i>i</i></h2><span class="count">154 words</span> scanned</div>
+        <div class="brand"><img class="logo" src="./icon.svg" alt=""> Psamgram <span>4.1</span></div>
+      </div>
+      <div class="belief">We believe that this entire text is AI Written.</div>
+      <div class="score">
+        <svg class="arc" viewBox="0 0 220 220" aria-hidden="true"><path class="track" d="M55 198.3a104 104 0 1 1 110 0"/>
+          <path class="progress" pathLength="100" d="M55 198.3a104 104 0 1 1 110 0"/></svg>
+        <svg class="robot" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="16" rx="3"/><path d="M12 6V2M2 15h20M8 10v1m8-1v1M8 18.5h.2m3.8 0h.2m3.8 0h.2"/></svg>
+        <strong><output for="percent">100</output><span>%</span></strong>
+        <div>of this text is <br>AI Written</div>
+      </div>
+      <input id="percent" type="range" min="0" max="100" value="100" aria-label="AI Written percentage">
+      <div class="feedback">Was this result helpful? <svg class="like" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 21H3V10h4zm0-11 5-8q4 0 2 8h6q2 0 1 3l-3 8H7"/></svg> <svg class="like" aria-hidden="true" viewBox="0 0 24 24"><path d="M7 21H3V10h4zm0-11 5-8q4 0 2 8h6q2 0 1 3l-3 8H7"/></svg> <svg class="close" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></svg></div>
+      <u>Incorrect result? Report it</u>
+      <footer><div><i>!</i> Upgrade</div><div class="outline"><svg class="share" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 11v10h16V11M12 15V2m-5 5 5-5 5 5"/></svg> Share Result</div></footer>
+    </div>
+    <div class="similarity">Similarity Analysis<div><svg class="lock" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10h16v12H4zM7 10V7a5 5 0 0 1 10 0v3m-5 5v3"/></svg> Upgrade to check for similarity.</div></div>
+  </section>
+</main>
+<div class="widget" aria-hidden="true"><svg viewBox="0 0 26 16"><path d="M12 13H6a5 5 0 0 1 0-10h13"/><circle cx="19" cy="8" r="5"/></svg></div>
+  <script src="./app.js"></script>
+</body>
+</html>
